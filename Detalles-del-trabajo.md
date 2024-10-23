@@ -1,0 +1,8 @@
+# Detalles del trabajo
+
+### Nos llegó una solicitud a un compañero de la carrera y a mi para realizar un proyecto Fullstack entre ambos. En principio, el cliente deseaba crear un e-commerce para su emprendimiento: PadelPoint, una tienda local de pádel de venta de paletas y productos relacionados al deporte. Algunos de sus requisitos y funcionalidades fueron los siguientes:
+
+* Diseño SEO-friendly: al ser una tienda virtual, obviamente aparecer más arriba en los motores de búsqueda es clave. Esto implicaba renderizado en servidor, prácticas como robots.txt, buena semántica en el HTML base, entre muchas más.
+* Una parte "Tienda", donde un usuario pudiese explorar libremente entre los productos de stock, teniendo también la posibilidad de añadir ítems a un carrito para más adelante poder finalizar el pago con una pasarela oficial o API externa. 
+* Una parte "Dashboard", donde un administrador iniciando sesión en la propia tienda, tenga acceso a una aplicación dentro de la misma aplicación donde gestionar creación, modificación y eliminación de registros de la base de datos de forma DIRECTA. Esto significaba que debíamos blindar las rutas que formaran parte de esa aplicación en base a un middleware que interceptara al usuario, verificara su rol y abriese o cerrase con llave la puerta por asi decirlo.
+* Diseño simple: El cliente no deseaba algo muy complejo en términos de diseño: no nos especificó un estilo de diseño web en particular. Nos dio total libertad para administrar los elementos como nosotros deseemos. A pesar de estas libertades, absolutamente nada en el diseño está implementado sin el visto bueno del cliente, con quien tuve la posibilidad de conversar algunas paletas de colores, fuentes, elementos, animaciones, etc. 
